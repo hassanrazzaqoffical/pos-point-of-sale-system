@@ -8,7 +8,7 @@ A fully offline point of sale system for shops and pharmacies — sales, stock, 
 
 
 ## Download
-Download **POS-Setup.exe** from the [Releases](https://github.com/hassanrazzaqoffical/pos-point-of-sale-system/releases) page (latest: v1.3.7). Windows 10/11 (64-bit). The installer may show an "unknown publisher" SmartScreen message — choose "More info → Run anyway".
+Download **POS-Setup.exe** from the [Releases](https://github.com/hassanrazzaqoffical/pos-point-of-sale-system/releases) page (latest: v1.3.8). Windows 10/11 (64-bit). The installer may show an "unknown publisher" SmartScreen message — choose "More info → Run anyway".
 
 
 ## Features
