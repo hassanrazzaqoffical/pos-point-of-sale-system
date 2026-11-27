@@ -1,11 +1,15 @@
 # POS — Point of Sale System
 
+
 A fully offline point of sale system for shops and pharmacies — sales, stock, purchases, customers, day close and reports, with offline license activation. No internet needed at the shop. Works in English and Urdu.
+
 
 **By Hassan Chand · Megainnovixa** — Support: +92-324-3791034 · hassanrazzaqoffical@gmail.com
 
+
 ## Download
-Download **POS-Setup.exe** from the [Releases](https://github.com/hassanrazzaqoffical/pos-point-of-sale-system/releases) page (latest: v1.3.6). Windows 10/11 (64-bit). The installer may show an "unknown publisher" SmartScreen message — choose "More info → Run anyway".
+Download **POS-Setup.exe** from the [Releases](https://github.com/hassanrazzaqoffical/pos-point-of-sale-system/releases) page (latest: v1.3.7). Windows 10/11 (64-bit). The installer may show an "unknown publisher" SmartScreen message — choose "More info → Run anyway".
+
 
 ## Features
 - Fast billing screen with barcode + camera scanning, held bills (Pending), discounts with admin PIN
@@ -18,6 +22,7 @@ Download **POS-Setup.exe** from the [Releases](https://github.com/hassanrazzaqof
 - Staff accounts with roles (Admin / Cashier) and permissions
 - Offline license activation: 15-day trial, monthly, yearly and lifetime plans — the software keeps working fully offline
 - Automatic backups and a complete activity log
+
 
 ## Screenshots
 ![Login](screenshots/01-login.png)
@@ -37,6 +42,7 @@ Download **POS-Setup.exe** from the [Releases](https://github.com/hassanrazzaqof
 ![About](screenshots/15-about.png)
 ![License](screenshots/16-license.png)
 ![Setup Wizard](screenshots/17-setup.png)
+
 
 ## License & Support
 This is commercial software by **Megainnovixa** (Owner & Developer: Hassan Chand). A license is issued per computer. For pricing, activation or support: WhatsApp +92-324-3791034 · hassanrazzaqoffical@gmail.com
