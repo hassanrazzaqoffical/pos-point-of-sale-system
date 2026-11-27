@@ -5,7 +5,7 @@ A fully offline point of sale system for shops and pharmacies — sales, stock, 
 **By Hassan Chand · Megainnovixa** — Support: +92-324-3791034 · hassanrazzaqoffical@gmail.com
 
 ## Download
-Download **POS-Setup.exe** from the [Releases](https://github.com/hassanrazzaqoffical/pos-point-of-sale-system/releases) page (latest: v1.321). Windows 10/11 (64-bit). The installer may show an "unknown publisher" SmartScreen message — choose "More info → Run anyway".
+Download **POS-Setup.exe** from the [Releases](https://github.com/hassanrazzaqoffical/pos-point-of-sale-system/releases) page (latest: v1.3.2). Windows 10/11 (64-bit). The installer may show an "unknown publisher" SmartScreen message — choose "More info → Run anyway".
 
 ## Features
 - Fast billing screen with barcode + camera scanning, held bills (Pending), discounts with admin PIN
